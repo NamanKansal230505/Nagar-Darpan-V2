@@ -1,0 +1,8 @@
+# Firebase credentials - keep out of version control
+js/firebase-config.js
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
